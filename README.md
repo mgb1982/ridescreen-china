@@ -4,6 +4,8 @@
 
 ## ⬇️ [下载最新版本（.apk）](https://github.com/mgb1982/ridescreen-china/releases/latest/download/RideScreen-china.apk)
 
+下载太慢或打不开？请用[备用下载](https://api.ridescreen.app/apk/RideScreen-china.apk)。
+
 > 🇬🇧 **Do you use Android Auto? This is not your version.** It is only for phones without Google services (China) and has no Android Auto. The normal app is [here](https://github.com/mgb1982/ridescreen-aa/releases/latest).
 >
 > 🇪🇸 **Si usas Android Auto, esta no es tu versión.** Es solo para móviles sin los servicios de Google (China) y no lleva Android Auto. La app normal está [aquí](https://github.com/mgb1982/ridescreen-aa/releases/latest).
